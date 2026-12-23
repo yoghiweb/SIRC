@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SIRC — Ingegneria oltre il calore</title>
+<meta name="description" content="Refrattari SIRC. Dal 1976, progettazione, materiali refrattari, montaggio e assistenza tecnica per l'industria.">
+<meta name="theme-color" content="#060505">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contatti" data-i="skip">Vai ai contatti</a>
+
+<header class="header" id="header">
+  <a href="#home" class="brand" aria-label="Refrattari SIRC"><img src="assets/img/logo.png" alt="SIRC" width="908" height="200"></a>
+  <nav id="nav" aria-label="Navigazione principale">
+    <a href="#azienda" data-i="navCompany">Azienda</a>
+    <a href="#materiali" data-i="navMaterials">Materiali</a>
+    <a href="#engineering" data-i="navEngineering">Engineering</a>
+    <a href="#settori" data-i="navSectors">Settori</a>
+    <a href="#contatti" data-i="navContact">Contatti</a>
+  </nav>
+  <div class="tools">
+    <button type="button" class="sound" aria-pressed="false"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span><span data-i="sound">Audio</span></button>
+    <div class="lang"><button type="button" data-lang="it" aria-pressed="true" aria-label="Italiano">IT</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+    <button type="button" class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<div id="world" class="world">
+  <div class="stage" aria-hidden="true"><canvas id="gl"></canvas><div class="grain"></div></div>
+
+  <div class="copy">
+    <div class="beat beat--sign" data-in="-1" data-out=".17">
+      <p data-i="heroKicker">Refrattari, ingegneria, dal 1976</p>
+    </div>
+
+    <section class="beat beat--left beat--hero" data-in=".76" data-out="1.17">
+      <h1 class="lines" data-i="heroTitle">Ingegneria<br>oltre <em>il calore.</em></h1>
+      <p data-i="heroText">Dove le condizioni diventano estreme, la scelta del refrattario fa la differenza.</p>
+      <div class="actions"><a class="btn btn--gold" href="#contatti" data-i="heroContact">Parla con noi</a><a class="btn" href="#settori" data-i="heroCta">Esplora i settori</a></div>
+    </section>
+
+    <div class="beat beat--year" data-in="1.36" data-out="1.57">
+      <strong>1976</strong><p data-i="yearLabel">Anno di inizio attività</p>
+    </div>
+
+    <section class="beat beat--left" data-in="1.86" data-out="2.24">
+      <h2 class="lines" data-i="aboutTitle">La forza<br>della materia.</h2>
+      <p data-i="aboutText">SIRC affianca l'industria nella scelta e nell'applicazione dei materiali refrattari. Unisce ingegneria, progettazione, fornitura, montaggio e assistenza tecnica, con personale specializzato.</p>
+    </section>
+
+    <section class="beat beat--left" data-in="2.32" data-out="2.74">
+      <h2 class="lines" data-i="materialsTitle">Progettati<br>per <em>resistere.</em></h2>
+      <ul>
+        <li data-i="m1">Mattoni refrattari densi e isolanti</li>
+        <li data-i="m2">Calcestruzzi refrattari, isolanti e speciali</li>
+        <li data-i="m3">Sagomati speciali e pannelli isolanti</li>
+        <li data-i="m4">Ancoraggi metallici</li>
+      </ul>
+      <a class="link" id="castwell-link" href="https://www.refrattarisirc.com/pages/home-castwell.php?lang=it-IT" target="_blank" rel="noopener" data-i="materialsCta">Scopri Cast Well</a>
+    </section>
+
+    <section class="beat beat--left" data-in="3.2" data-out="3.72">
+      <h2 class="lines" data-i="sectorTitle">Sfide diverse.<br>Un'unica<br><em>expertise.</em></h2>
+      <p data-i="sectorText">Dal petrolchimico alla fonderia, i refrattari si integrano con le esigenze di ogni processo industriale.</p>
+      <a class="link" href="#settori" data-i="heroCta">Esplora i settori</a>
+    </section>
+
+    <section class="beat beat--right" data-in="4.2" data-out="4.7">
+      <h2 class="lines" data-i="engTitle">Dall'idea<br>al <em>forno.</em></h2>
+      <p data-i="engText">Progettiamo la soluzione refrattaria in funzione dell'applicazione e delle esigenze dell'impianto.</p>
+      <a class="link" href="#processo" data-i="engCta">Il nostro approccio</a>
+    </section>
+  </div>
+
+  <div class="stripes" role="group" aria-label="Capitoli">
+    <button type="button" data-go="0"><i></i><span data-i="c1">Accensione</span></button>
+    <button type="button" data-go="1"><i></i><span data-i="c2">Forno</span></button>
+    <button type="button" data-go="2.05"><i></i><span data-i="c3">Materia</span></button>
+    <button type="button" data-go="3.4"><i></i><span data-i="c4">Colata</span></button>
+    <button type="button" data-go="4.4"><i></i><span data-i="c5">Progetto</span></button>
+  </div>
+  <div class="hint" aria-hidden="true"><span data-i="scroll">Scorri per entrare</span><i></i></div>
+
+  <div class="track">
+    <span class="anchor" id="home" data-at="0"></span>
+    <span class="anchor" id="azienda" data-at="2.04"></span>
+    <span class="anchor" id="materiali" data-at="2.5"></span>
+    <span class="anchor" id="engineering" data-at="4.42"></span>
+  </div>
+</div>
+
+<div class="after">
+  <section id="processo" class="process">
+    <div class="wrap">
+      <h2 class="rise" data-i="processTitle">Una soluzione.<br><em>Ogni fase.</em></h2>
+      <ol class="phases">
+        <li class="rise"><h3 data-i="s1Title">Analisi</h3><p data-i="s1Text">Selezione del materiale refrattario in relazione alle condizioni di esercizio.</p></li>
+        <li class="rise"><h3 data-i="s2Title">Progettazione</h3><p data-i="s2Text">Soluzioni progettate per rivestimenti, forme speciali e ancoraggi.</p></li>
+        <li class="rise"><h3 data-i="s3Title">Fornitura e posa</h3><p data-i="s3Text">Disponibilità di materiali, montaggio e realizzazione di forni industriali.</p></li>
+        <li class="rise"><h3 data-i="s4Title">Assistenza tecnica</h3><p data-i="s4Text">Supporto specializzato per scegliere e applicare i refrattari.</p></li>
+      </ol>
+      <div class="turnkey rise">
+        <h3 data-i="detailsTitle">Forni industriali chiavi in mano</h3>
+        <dl>
+          <div><dt data-i="furnaceAl">Alluminio</dt><dd data-i="furnaceAlText">Fusione, omogeneizzazione, mantenimento, canali di colata e trasporto.</dd></div>
+          <div><dt data-i="furnaceZn">Zinco</dt><dd data-i="furnaceZnText">Forni di produzione e vasche di immersione con riscaldamento dedicato.</dd></div>
+          <div><dt data-i="furnaceFe">Metallurgia ferrosa</dt><dd data-i="furnaceFeText">Forni per riscaldo, trattamento termico e ricottura.</dd></div>
+          <div><dt>PLC / BMS</dt><dd data-i="furnaceControl">Sistemi di controllo dei cicli, flussi e temperature, integrabili con altri software.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="settori" class="sectors" aria-labelledby="sectors-title">
+    <div class="sector-photos" aria-hidden="true"></div>
+    <div class="wrap sector-grid">
+      <div>
+        <h2 id="sectors-title" class="sectors-title" data-i="sectorsHeading">Settori</h2>
+        <div class="sector-tabs" role="tablist" aria-orientation="vertical" aria-labelledby="sectors-title"></div>
+      </div>
+      <div class="sector-panel" role="tabpanel" id="sector-panel" tabindex="0">
+        <h3 id="sector-name">Petrolchimico</h3>
+        <p id="sector-description">Forni di processo e unità di recupero dello zolfo: applicazioni nei reformer, negli heater e nelle camere di combustione.</p>
+        <a id="sector-link" class="link" href="https://www.refrattarisirc.com/pages/settori-sirc.php?lang=it-IT" target="_blank" rel="noopener" data-i="sectorMore">Scheda tecnica sul sito originale</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti" class="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-info">
+        <h2 class="rise" data-i="contactTitle">Parliamo<br>del tuo progetto.</h2>
+        <p data-i="contactText">Raccontaci le tue esigenze applicative e di progetto. Il nostro ufficio commerciale è a tua disposizione.</p>
+        <a class="big" href="mailto:sirc@refrattarisirc.com">sirc@refrattarisirc.com</a>
+        <a class="big" href="tel:+390258178710">+39 02 58178710</a>
+        <div class="places">
+          <div><h3 data-i="headOffice">Sede legale</h3><address>Via Pietro Custodi, 3<br>20136 Milano, Italia</address></div>
+          <div><h3 data-i="warehouse">Magazzino</h3><address>Via Gulf Italiana, 2<br>26827 Terranova dei Passerini (LO)</address><p>08:00–12:30, 14:00–17:00</p></div>
+        </div>
+        <p class="note" data-i="aboutSub">Il magazzino di Terranova dei Passerini mette a disposizione materiali prodotti dalla controllata Cast Well e da altri produttori specializzati.</p>
+      </div>
+      <form id="contact-form" class="form">
+        <h3 data-i="formTitle">Richiedi informazioni</h3>
+        <p data-i="formText">Compila i campi per preparare una richiesta via email.</p>
+        <div class="pair">
+          <label><span data-i="formName">Nome e cognome</span><input name="name" autocomplete="name" required></label>
+          <label><span data-i="formCompany">Azienda</span><input name="company" autocomplete="organization" required></label>
+        </div>
+        <div class="pair">
+          <label><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+          <label><span data-i="formPhone">Telefono</span><input type="tel" name="phone" autocomplete="tel"></label>
+        </div>
+        <label><span data-i="formSubject">Area di interesse</span><select name="interest" id="interest"><option>Engineering</option><option>Materiali refrattari</option><option>Assistenza tecnica</option><option>Altro</option></select></label>
+        <label><span data-i="formMessage">Messaggio</span><textarea rows="4" name="message" required></textarea></label>
+        <label class="check"><input type="checkbox" required><span><span data-i="formPrivacy">Ho letto l'informativa privacy.</span> <a href="https://www.refrattarisirc.com/downloads/sirc_cookie_privacy_policy.pdf" target="_blank" rel="noopener" data-i="formPolicy">Informativa</a></span></label>
+        <button class="btn btn--gold" type="submit" data-i="formSubmit">Prepara email</button>
+        <p class="status" role="status" id="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <a href="#home" class="foot-logo" aria-label="SIRC"><img src="assets/img/logo.png" alt="" width="908" height="200" loading="lazy"></a>
+      <div class="foot-line">
+        <span>REFRATTARI SIRC S.r.l. P. IVA IT 07401620153, R.E.A. MI 2560074</span>
+        <a href="https://www.refrattarisirc.com/downloads/sirc_cookie_privacy_policy.pdf" target="_blank" rel="noopener">Privacy &amp; Cookie Policy</a>
+        <span data-i="conceptNote">Concept grafico, immagini illustrative generate</span>
+      </div>
+    </div>
+  </footer>
+</div>
+</main>
+
+<script src="js/world-gl.js"></script>
+<script src="js/scrub-engine.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
